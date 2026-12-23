@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Consultas de tarot: leituras objetivas, detalhadas, métodos e combos, com agendamento pelo WhatsApp.">
+    <meta name="theme-color" content="#2a070e">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Vic Tarot | Consultas de tarot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500&amp;family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+      <a class="marca" href="#inicio">
+        <img src="img/logo.png" alt="Vic Tarot, início">
+      </a>
+      <button id="hamb" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <i></i>
+        <i></i>
+        <i></i>
+      </button>
+      <nav id="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#consultas">Consultas</a>
+        <a href="#atendimento">Atendimento</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Agendar</a>
+      </nav>
+    </header>
+    <main id="conteudo">
+      <section id="inicio">
+        <img class="fundo" src="img/web/mesa.jpg" alt="">
+        <div class="texto">
+          <h1>O Tarot como guia para uma vida mais consciente.</h1>
+          <p>Descubra respostas, encontre clareza e abrace novas possibilidades.</p>
+        </div>
+      </section>
+      <section id="sobre">
+        <img class="sol" src="img/web/sol.webp" alt="">
+        <div>
+          <h2>Sobre mim</h2>
+          <p>Comecei no tarot como consulente. A estética das cartas me chamou a atenção, assim como a ideia de um oráculo que funciona sem base em religião. Eu ainda não sabia que o tarot é, basicamente, uma interpretação de símbolos.</p>
+          <p>Quando ganhei meu primeiro baralho, passei a estudar de verdade. As tiragens começaram como hobby, mas me identifiquei muito e gostei de ler para outras pessoas ao ver que as coisas realmente aconteciam.</p>
+          <a class="btn" href="#consultas">Conhecer as leituras</a>
+        </div>
+      </section>
+      <section id="consultas">
+        <img class="flor girassol esq" style="--w:190px" src="img/web/girassol.png" alt="">
+        <h2>Escolha sua consulta</h2>
+        <p>Toque em uma carta para ver as leituras e os valores.</p>
+        <div class="consulta">
+          <div id="abas" role="group" aria-label="Categorias"></div>
+          <div class="painel" aria-live="polite">
+            <h3 id="categoria"></h3>
+            <ul id="lista"></ul>
+          </div>
+        </div>
+      </section>
+      <section id="atendimento">
+        <h2>Como funciona o atendimento</h2>
+        <ol>
+          <li>
+            <h3>Escolha a consulta</h3>
+            <p>Compare nomes, descrições e valores.</p>
+          </li>
+          <li>
+            <h3>Chame no WhatsApp</h3>
+            <p>A mensagem já vai preenchida; é só enviar.</p>
+          </li>
+          <li>
+            <h3>Combine os detalhes</h3>
+            <p>Tire suas dúvidas sobre horário e pagamento na própria conversa.</p>
+          </li>
+        </ol>
+      </section>
+      <section id="contato">
+        <img class="flor rosa esq" style="--w:260px" src="img/web/rosa.png" alt="">
+        <div>
+          <h2>Peça sua consulta</h2>
+          <p>Escreva seu nome e escolha a leitura. O WhatsApp abre com a mensagem pronta, é só enviar.</p>
+        </div>
+        <form id="form">
+          <label for="nome">Seu nome</label>
+          <input id="nome" name="nome" autocomplete="name" required>
+          <label for="escolha">Consulta</label>
+          <select id="escolha" name="escolha" required>
+            <option value>Escolha a consulta</option>
+          </select>
+          <label for="obs">Quer acrescentar algo? (opcional)</label>
+          <textarea id="obs" name="obs" rows="3"></textarea>
+          <p class="rotulo">Sua mensagem</p>
+          <p id="previa"></p>
+          <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+          <p id="aviso" role="status"></p>
+        </form>
+      </section>
+      <section id="depoimentos">
+        <img class="flor girassol esq" style="--w:200px" src="img/web/girassol.png" alt="">
+        <img class="flor girassol dir" style="--w:200px" src="img/web/girassol.png" alt="">
+        <h2>Depoimentos</h2>
+        <p class="intro">Resumo do que chegou pelo WhatsApp depois das consultas.</p>
+        <div class="depos">
+          <figure>
+            <img src="img/web/depo1.jpg" alt="Mensagens de agradecimento pelos conselhos, dizendo que abriram a mente" loading="lazy">
+            <figcaption>Agradeceu os conselhos e contou que a conversa abriu a sua mente.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/web/depo2.jpg" alt="Resposta “Muito” à pergunta se a tiragem foi certeira" loading="lazy">
+            <figcaption>Disse que a tiragem foi muito certeira.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/web/depo3.jpg" alt="Transcrição de áudio comentando a carta do Diabo" loading="lazy">
+            <figcaption>Contou que a leitura da carta do Diabo bateu bastante, que gostou e que vai colocar em prática.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="duvidas">
+        <img class="flor rosa esq" style="--w:240px" src="img/web/rosa.png" alt="">
+        <h2>Perguntas frequentes</h2>
+        <div>
+          <details>
+            <summary>Como faço o agendamento?</summary>
+            <p>Escolha a consulta, toque em “Quero este”, escreva seu nome no formulário e envie pelo WhatsApp.</p>
+          </details>
+          <details>
+            <summary>Qual a diferença entre objetiva e detalhada?</summary>
+            <p>A objetiva responde sim ou não, com explicação breve. A detalhada usa mais cartas, de 6 a 9 conforme a pergunta, com explicação longa e profunda. Nas duas, a resposta é confirmada com o baralho cigano.</p>
+          </details>
+          <details>
+            <summary>O que vem no combo básico?</summary>
+            <p>2 perguntas objetivas e 1 detalhada, por R$ 10,00.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p class="marca">Vic Tarot</p>
+      <nav aria-label="Rodapé">
+        <a href="#sobre">Sobre</a>
+        <a href="#consultas">Consultas</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn" href="#contato">Agendar pelo WhatsApp</a>
+    </footer>
+    <script src="js/dados.js"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>
